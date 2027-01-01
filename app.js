@@ -1,3 +1,17 @@
+// 保证看到最新版：浏览器会把旧页面存十分钟，所以每次打开时问一下服务器，有新版就换上再刷新一次
+(async () => {
+  if (location.protocol === 'file:') return;
+  try {
+    const r = await fetch(location.pathname, { cache: 'no-cache' });
+    const latest = Date.parse(r.headers.get('last-modified'));
+    if (!r.ok || !(latest - Date.parse(document.lastModified) > 60000)) return; // 各服务器的时间会差几秒，差一分钟以上才算新版
+    if (sessionStorage.getItem('latest') === String(latest)) return; // 同一版只刷新一次
+    sessionStorage.setItem('latest', latest);
+    await Promise.all(['app.js', 'styles.css'].map((f) => fetch(f, { cache: 'reload' })));
+    location.reload();
+  } catch { /* 没有网络时，照常显示已有的页面 */ }
+})();
+
 // 论文筛选；手机上先显示 3 篇。没有脚本时，页面直接显示全部论文。
 (() => {
   const items = [...document.querySelectorAll('.pubs li')];
