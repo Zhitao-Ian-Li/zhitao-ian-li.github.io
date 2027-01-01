@@ -113,6 +113,7 @@
     [6, 'bus', 'The city is waking up, and', 'buses', 'go first.'],
     [8, 'metro', 'It is rush hour, and the', 'metro', 'takes over.'],
     [10, 'bus', 'The rush is over, and', 'buses', 'carry the day.'],
+    [17, 'bus', 'The evening rush is building, and', 'buses', 'still lead.'],
     [18, 'metro', 'It is the evening rush, and the', 'metro', 'leads again.'],
     [20, 'metro', 'The city is heading home, and the', 'metro', 'still leads.'],
     [22, 'taxi', 'It is late, and', 'taxis', 'are back on the night shift.'],
