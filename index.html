@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zhitao (Ian) Li | Urban mobility and transport resilience</title>
+<meta name="description" content="Zhitao (Ian) Li is a Postdoctoral Fellow in civil engineering at Clemson University. He studies urban mobility, multilayer transport networks and travel under disruption, with a current focus on disaster evacuation.">
+<meta name="author" content="Zhitao Li">
+<meta name="theme-color" content="#07090A">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Zhitao (Ian) Li | Urban mobility and transport resilience">
+<meta property="og:description" content="Zhitao (Ian) Li is a Postdoctoral Fellow in civil engineering at Clemson University. He studies urban mobility, multilayer transport networks and travel under disruption, with a current focus on disaster evacuation.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/source-serif-4-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script src="app.js" defer></script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Person",
+ "name": "Zhitao Li",
+ "alternateName": "Ian Li",
+ "honorificSuffix": "Ph.D.",
+ "jobTitle": "Postdoctoral Fellow",
+ "email": "mailto:zhitaol@clemson.edu",
+ "worksFor": {
+  "@type": "Organization",
+  "name": "Glenn Department of Civil Engineering, Clemson University"
+ },
+ "alumniOf": {
+  "@type": "CollegeOrUniversity",
+  "name": "Central South University"
+ },
+ "knowsAbout": [
+  "Urban mobility",
+  "Public transport",
+  "Multilayer transport networks",
+  "Built environment",
+  "Disaster evacuation"
+ ],
+ "sameAs": [
+  "https://scholar.google.com/citations?user=jm1bsEwAAAAJ",
+  "https://orcid.org/0000-0002-2979-5965"
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="wrap top">
+<a class="name" href="#top">Zhitao (Ian) Li</a>
+<nav aria-label="Main">
+<a class="tonews" href="#news">News</a>
+<a href="#research">Research</a>
+<a href="#publications">Publications</a>
+<a href="#background">Background</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<main id="main" tabindex="-1" style="outline:0">
+
+<section class="hero">
+<div class="intro">
+<h1>Reading the city through movement</h1>
+<p class="lead">I study how people move through cities, which places their transport networks depend on, and what happens when travel is disrupted. My current focus is disaster evacuation, and I welcome collaboration.</p>
+<div class="person">
+<img src="images/portrait.webp" width="640" height="800" alt="Zhitao (Ian) Li">
+<div>
+<p class="who">Zhitao (Ian) Li, Ph.D.</p>
+<p>Postdoctoral Fellow</p>
+<p class="small">Glenn Department of Civil Engineering, Clemson University</p>
+</div>
+</div>
+<div class="links">
+<a class="btn" href="mailto:zhitaol@clemson.edu">Email me</a>
+<a href="https://scholar.google.com/citations?user=jm1bsEwAAAAJ">Google Scholar</a>
+<a href="https://orcid.org/0000-0002-2979-5965">ORCID</a>
+</div>
+</div>
+<figure class="day">
+<div class="city" id="city">
+<img src="images/hero.webp" width="1900" height="1002" fetchpriority="high" alt="Map of trips across Shenzhen. Metro flows form long corridors, bus flows spread to the north, taxi flows fan out from the airport, and shared bike flows stay in short local clusters.">
+</div>
+<figcaption>
+<div id="now" hidden>
+<div class="clock"><span id="time"></span><p><small id="when"></small><span id="tell"></span></p></div>
+<div class="hours"><svg id="bars" viewBox="0 0 240 100" preserveAspectRatio="none" aria-hidden="true"></svg><input id="hour" type="range" min="0" max="1439" step="1" aria-label="Time of day in Shenzhen"></div>
+<div class="ticks" aria-hidden="true"><span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>24:00</span></div>
+</div>
+<div class="key">
+<ul class="legend">
+<li class="metro">Metro <b></b></li>
+<li class="bus">Bus <b></b></li>
+<li class="bike">Shared bike <b></b></li>
+<li class="taxi">Taxi <b></b></li>
+</ul>
+<button id="play" type="button" hidden>Play</button>
+</div>
+<p><span id="sharenote" hidden>Drag the white line to change the hour. Bars: mode shares, average weekday, May 2019. </span>Map: strongest flows between 1 km cells, <span id="mapnote">7 to 9 a.m.</span>, 6–12 May 2019.</p>
+</figcaption>
+</figure>
+</section>
+
+<!-- 新闻：只放学术动态和进展。新的写在最上面，旧的不用删。有具体日期的活动加 data-event，日期没到会自动标 Upcoming，过后自动变成普通记录 -->
+<section class="news" id="news">
+<div class="wrap">
+<h2>News</h2>
+<ul>
+<li><time datetime="2027-01-11" data-event>11 January 2027</time><p>Poster at the TRB Annual Meeting, Washington, DC, 1:30–3:15 p.m.: <em>What If You Ride Past Your Bus Stop?</em></p></li>
+<li><time datetime="2027-01">January 2027</time><p>New paper with Yifeng Ji in <em>Journal of Environmental Management</em>: <a href="https://doi.org/10.1016/j.jenvman.2026.131724">Understanding urban compactness and thermal conditions under rapid urbanization</a></p></li>
+<li><time datetime="2026-07">July 2026</time><p>Joined the Glenn Department of Civil Engineering at Clemson University as a Postdoctoral Fellow.</p></li>
+</ul>
+</div>
+</section>
+
+<!-- 从一个人开始：时刻取自 TUST 2025 视频，659 名乘客的中位时间 -->
+<section class="wrap one" aria-labelledby="one-h">
+<div>
+<h2 id="one-h">It starts with one person</h2>
+<p>At 08:27 someone boards the metro at Bihaiwan. Twenty-three minutes later they get off at Houhai. In the evening they ride back.</p>
+<p>What happens in between, the data does not say.</p>
+</div>
+<figure>
+<svg viewBox="0 0 640 276" role="img" aria-label="A day on a line from 06:00 to 24:00. Boards at Bihaiwan 08:27, gets off at Houhai 08:50, boards again 19:24, back at Bihaiwan 19:46.">
+<line x1="20.0" y1="236" x2="620.0" y2="236" class="ax"/>
+<text x="20.0" y="262" class="tk">06:00</text><text x="220.0" y="262" class="tk" text-anchor="middle">12:00</text><text x="420.0" y="262" class="tk" text-anchor="middle">18:00</text><text x="620.0" y="262" class="tk" text-anchor="end">24:00</text>
+<path class="day" d="M20.0 190H101.7L114.4 90H466.7L478.9 190H620.0"/>
+<path class="ride" d="M101.7 190L114.4 90"/><path class="ride" d="M466.7 90L478.9 190"/>
+<circle cx="101.7" cy="190" r="5"/><circle cx="114.4" cy="90" r="5"/><circle cx="466.7" cy="90" r="5"/><circle cx="478.9" cy="190" r="5"/>
+<text x="89.7" y="178" text-anchor="end">08:27</text><text x="114.4" y="68">08:50</text><text x="466.7" y="68" text-anchor="end">19:24</text><text x="490.9" y="178">19:46</text>
+<text x="290.55" y="120" class="tk" text-anchor="middle">Houhai</text><text x="20.0" y="217" class="tk">Bihaiwan</text><text x="620.0" y="217" class="tk" text-anchor="end">Bihaiwan</text>
+<circle class="me" r="8"><animateMotion dur="14s" repeatCount="indefinite" path="M20.0 190H101.7L114.4 90H466.7L478.9 190H620.0"/></circle>
+</svg>
+<figcaption>Median times of the 659 riders who made this trip and came back on 8 May 2019.</figcaption>
+</figure>
+</section>
+
+<section class="wrap sec" id="research">
+<h2 class="route"><a href="#everyday">From everyday trips,</a> <a href="#network">to the network beneath them,</a> <a href="#disruption">to the moment they fail</a></h2>
+
+<article class="topic" id="everyday">
+<div>
+<h3>Travel and the built environment</h3>
+<p>When do people take the metro, a bus, a taxi or a shared bike, and how does the city around them shape that choice? I compare trip records from all four modes in the same city.</p>
+<ul>
+<li>Each mode has its own reach. Most of the drop in trips with distance happens within 2 km for shared bikes, 5.5 km for buses, 10 km for taxis, and 11 km for metro and bus combined. <a href="https://doi.org/10.1016/j.scs.2024.105789">Sustain. Cities Soc. 2024</a></li>
+<li>Where metro is available, it carries more than half of public transport trips on most of the busier routes between two places. <a href="https://doi.org/10.1016/j.jclepro.2024.144038">J. Clean. Prod. 2024</a></li>
+<li>Metro riders’ days are more varied at weekends, and generally more varied at suburban stations than downtown. <a href="https://doi.org/10.1016/j.tust.2025.106488">Tunn. Undergr. Space Technol. 2025</a></li>
+</ul>
+</div>
+<figure>
+<div class="maps">
+<div class="metro"><img src="images/metro.webp" width="900" height="558" loading="lazy" alt="Metro flows: long corridors into the centre"><p>Metro: long corridors</p></div>
+<div class="bus"><img src="images/bus.webp" width="900" height="558" loading="lazy" alt="Bus flows: the widest coverage"><p>Bus: widest coverage</p></div>
+<div class="taxi"><img src="images/taxi.webp" width="900" height="558" loading="lazy" alt="Taxi flows: concentrated downtown and at the airport"><p>Taxi: downtown and airport</p></div>
+<div class="bike"><img src="images/bike.webp" width="900" height="558" loading="lazy" alt="Shared bike flows: short local clusters"><p>Shared bike: short and local</p></div>
+</div>
+<figcaption>The same morning trips, one mode at a time. Brightness is scaled within each mode.</figcaption>
+</figure>
+</article>
+
+<article class="topic" id="network">
+<figure>
+<div class="layers">
+<img src="images/layers.webp" width="1500" height="1290" loading="lazy" alt="Four stacked network layers for metro, bus, taxi and shared bike. Dashed vertical lines join the same ten busy places across all layers.">
+<span class="metro" style="--y:21.5%">Metro</span>
+<span class="bus" style="--y:44.5%">Bus</span>
+<span class="taxi" style="--y:67%">Taxi</span>
+<span class="bike" style="--y:89.5%">Shared bike</span>
+</div>
+<figcaption>Four modes, one network. Dashed lines join the ten grid cells with the most departures across all modes.</figcaption>
+</figure>
+<div>
+<h3>Multilayer transport networks</h3>
+<p>Metro, bus, taxi and shared bike share the same places. I model them as layers of one network to find the places the whole system depends on.</p>
+<ul>
+<li>Joining metro, bus and shared bikes into one network cuts the average path between places from 12.7 links, on buses alone, to 5.0. <a href="https://doi.org/10.1016/j.physa.2023.128977">Physica A 2023</a></li>
+<li>The 50 most critical places follow the metro most closely. Across the whole city, the ranking follows the bus network instead. <a href="https://doi.org/10.1016/j.chaos.2022.112998">Chaos Solitons Fractals 2023</a></li>
+<li>Travel demand divides the city into six communities in the morning peak and seven in the evening, close to its planned functional zones. <a href="https://doi.org/10.1016/j.apgeog.2024.103337">Appl. Geogr. 2024</a></li>
+</ul>
+</div>
+</article>
+
+<article class="topic" id="disruption">
+<div>
+<h3>Mobility under disruption</h3>
+<p>At Clemson I now focus on disaster evacuation. I also study small failures in everyday travel, such as riding past your stop.</p>
+<ul>
+<li><em>What If You Ride Past Your Bus Stop?</em> With Haizhong Wang and Luyu Liu. Poster at the TRB Annual Meeting, January 2027.</li>
+</ul>
+</div>
+<figure>
+<div class="diagram">
+<div>
+<strong class="ask">You look up. Your stop was three stops ago.</strong>
+<div class="track" aria-hidden="true"><i class="ln taxi" style="--a:5%;--b:91%"></i><i class="ring taxi" style="--a:35%"></i><i class="ring taxi" style="--a:65%"></i><i class="ar taxi" style="--a:calc(95% - 18px)"></i><i class="dot metro" style="--a:5%"></i><i class="dot taxi" style="--a:95%"></i></div>
+<div class="ends"><span style="color:#8CC2FF">Intended stop</span><span style="color:#FFA36E">Where you get off</span></div>
+</div>
+<div class="ways">
+<strong>How do you get back?</strong>
+<div class="way" data-way="walk"><span>Walk</span><div class="track" aria-hidden="true"><i class="ln walk" style="--a:9%;--b:95%"></i><i class="al walkarrow" style="--a:calc(5% + 18px)"></i><i class="dot metro" style="--a:5%"></i><i class="dot taxi" style="--a:95%"></i></div></div>
+<div class="way" data-way="one"><span>Take one bus</span><div class="track" aria-hidden="true"><i class="ln walk" style="--a:82%;--b:95%"></i><i class="ln bus" style="--a:18%;--b:82%"></i><i class="ln walk" style="--a:9%;--b:18%"></i><i class="ring bus" style="--a:82%"></i><i class="al bus" style="--a:50%"></i><i class="ring bus" style="--a:18%"></i><i class="al walkarrow" style="--a:calc(5% + 18px)"></i><i class="dot metro" style="--a:5%"></i><i class="dot taxi" style="--a:95%"></i></div></div>
+<div class="way" data-way="two"><span>Take two buses, with a transfer</span><div class="track" aria-hidden="true"><i class="ln walk" style="--a:82%;--b:95%"></i><i class="ln bus" style="--a:18%;--b:82%"></i><i class="ln walk" style="--a:9%;--b:18%"></i><i class="ring bus" style="--a:82%"></i><i class="al bus" style="--a:66%"></i><i class="ring tr" style="--a:50%"></i><i class="al bus" style="--a:34%"></i><i class="ring bus" style="--a:18%"></i><i class="al walkarrow" style="--a:calc(5% + 18px)"></i><i class="dot metro" style="--a:5%"></i><i class="dot taxi" style="--a:95%"></i></div></div>
+</div>
+</div>
+<p class="reply" id="reply" role="status" hidden></p>
+<figcaption>Concept only. Solid lines are bus trips, dotted lines are walking, and the ringed dot is a transfer.</figcaption>
+</figure>
+</article>
+</section>
+
+<section class="wrap sec" id="publications">
+<div class="pubhead">
+<h2>Selected publications</h2>
+<div class="filters" role="group" aria-label="Filter publications by topic" hidden>
+<button type="button" data-topic="all" aria-pressed="true">All</button>
+<button type="button" data-topic="built" aria-pressed="false">Built environment</button>
+<button type="button" data-topic="network" aria-pressed="false">Networks</button>
+</div>
+</div>
+<p class="filmnote">For the full list, see <a href="https://scholar.google.com/citations?user=jm1bsEwAAAAJ">Google Scholar</a> or <a href="https://orcid.org/0000-0002-2979-5965">ORCID</a>.</p>
+<p id="pub-status" role="status" class="skip"></p>
+<!-- 新增论文：复制一个 li 放到最上面；data-topic 写 built 或 network，按钮上的篇数会自动更新。
+     视频：mp4 放进 videos，封面放进 images/films，再写一个 a.film；没有视频的论文不写 -->
+<ol class="pubs">
+<li data-topic="built">
+<span class="yr">2025</span>
+<div>
+<a class="title" href="https://doi.org/10.1016/j.tust.2025.106488">Relationship between the built environment and metro usage patterns: A motif-based perspective</a>
+<p class="find">Thirteen travel patterns cover the most common metro days. Mixed land use and housing go with more varied patterns, commercial areas with more uniform ones.</p>
+<p class="cite small"><b>Zhitao Li</b>, Jinjun Tang, Yifeng Ji, Xiao Liang, Lipeng Hu, Cheng Hu. <em>Tunnelling and Underground Space Technology</em>, 159, 106488</p>
+</div>
+<a class="film" href="videos/2025-metro-motifs.mp4" aria-label="Watch film, 1 min 41 s: Relationship between the built environment and metro usage patterns: A motif-based perspective">
+<img src="images/films/2025-metro-motifs.webp" width="640" height="360" loading="lazy" alt="">
+<span>Watch film</span><time datetime="PT1M41S">1:41</time>
+</a>
+</li>
+<li data-topic="built">
+<span class="yr">2025</span>
+<div>
+<a class="title" href="https://doi.org/10.1016/j.jtrangeo.2024.104104">Exploring spatiotemporal characteristics of ride-hailing ridership connecting with metro stations: A comparative analysis of holidays, weekdays, and weekends</a>
+<p class="find">Riders use ride-hailing more to reach the metro than to leave it. Use falls during the Spring Festival, though a few leisure and transfer stations see more.</p>
+<p class="cite small"><b>Zhitao Li</b>, Fan Gao, Jingjing Hao, Jian Liang, Chunyang Han, Jinjun Tang. <em>Journal of Transport Geography</em>, 123, 104104</p>
+</div>
+<a class="film" href="videos/2025-ride-hailing-metro.mp4" aria-label="Watch film, 1 min 43 s: Exploring spatiotemporal characteristics of ride-hailing ridership connecting with metro stations: A comparative analysis of holidays, weekdays, and weekends">
+<img src="images/films/2025-ride-hailing-metro.webp" width="640" height="360" loading="lazy" alt="">
+<span>Watch film</span><time datetime="PT1M43S">1:43</time>
+</a>
+</li>
+<li data-topic="built">
+<span class="yr">2024</span>
+<div>
+<a class="title" href="https://doi.org/10.1016/j.scs.2024.105789">Exploring the association between multi-mode transport and the built environment: A comparative study of metro, bus, taxi, and shared bike use</a>
+<p class="find">Metro and bus carry most trips by day and taxis lead overnight, while shared bikes never lead but are always present.</p>
+<p class="cite small"><b>Zhitao Li</b>, Jinjun Tang, Wenkang Zhang, Yifeng Ji, Lida Cui, Cheng Hu, Chuyun Zhao. <em>Sustainable Cities and Society</em>, 114, 105789</p>
+</div>
+<a class="film" href="videos/2024-four-modes.mp4" aria-label="Watch film, 1 min 36 s: Exploring the association between multi-mode transport and the built environment: A comparative study of metro, bus, taxi, and shared bike use">
+<img src="images/films/2024-four-modes.webp" width="640" height="360" loading="lazy" alt="">
+<span>Watch film</span><time datetime="PT1M36S">1:36</time>
+</a>
+</li>
+<li data-topic="network">
+<span class="yr">2024</span>
+<div>
+<a class="title" href="https://doi.org/10.1016/j.apgeog.2024.103337">Investigating urban mobility through multi-source public transportation data: A multiplex network perspective</a>
+<p class="find">The four modes mix most in central areas. Ridership rises with metro station density only up to about one station per square kilometre.</p>
+<p class="cite small"><b>Zhitao Li</b>, Jinjun Tang, Tao Feng, Biao Liu, Junqiang Cao, Tianjian Yu, Yifeng Ji. <em>Applied Geography</em>, 169, 103337</p>
+</div>
+<a class="film" href="videos/2024-multiplex-mobility.mp4" aria-label="Watch film, 1 min 45 s: Investigating urban mobility through multi-source public transportation data: A multiplex network perspective">
+<img src="images/films/2024-multiplex-mobility.webp" width="640" height="360" loading="lazy" alt="">
+<span>Watch film</span><time datetime="PT1M45S">1:45</time>
+</a>
+</li>
+<li data-topic="built">
+<span class="yr">2024</span>
+<div>
+<a class="title" href="https://doi.org/10.1016/j.jclepro.2024.144038">Understanding the interplay among urban public transport modes: Spatial variation and built environment effects</a>
+<p class="find">Travel distance shapes mode share most: trips beyond 8 km favour the metro. Where there is no metro, buses act as its substitute.</p>
+<p class="cite small"><b>Zhitao Li</b>, Jinjun Tang, Tianjian Yu, Biao Liu, Junqiang Cao. <em>Journal of Cleaner Production</em>, 479, 144038</p>
+</div>
+<a class="film" href="videos/2024-mode-interplay.mp4" aria-label="Watch film, 1 min 48 s: Understanding the interplay among urban public transport modes: Spatial variation and built environment effects">
+<img src="images/films/2024-mode-interplay.webp" width="640" height="360" loading="lazy" alt="">
+<span>Watch film</span><time datetime="PT1M48S">1:48</time>
+</a>
+</li>
+<li data-topic="built">
+<span class="yr">2024</span>
+<div>
+<a class="title" href="https://doi.org/10.1007/s11116-023-10372-6">Analysis of mobility patterns for urban taxi ridership: the role of the built environment</a>
+<p class="find">Weekday taxi demand follows four patterns with different drivers, such as finance in Futian and night-time entertainment in Luohu.</p>
+<p class="cite small"><b>Zhitao Li</b>, Xiaolu Wang, Fan Gao, Jinjun Tang, Hanmeng Xu. <em>Transportation</em>, 51(4), 1409–1431</p>
+</div>
+<a class="film" href="videos/2024-taxi-patterns.mp4" aria-label="Watch film, 1 min 39 s: Analysis of mobility patterns for urban taxi ridership: the role of the built environment">
+<img src="images/films/2024-taxi-patterns.webp" width="640" height="360" loading="lazy" alt="">
+<span>Watch film</span><time datetime="PT1M39S">1:39</time>
+</a>
+</li>
+<li data-topic="network">
+<span class="yr">2023</span>
+<div>
+<a class="title" href="https://doi.org/10.1016/j.chaos.2022.112998">Improved centrality measure based on the adapted PageRank algorithm for urban transportation multiplex networks</a>
+<p class="find">A centrality measure that joins PageRank with a gravity model finds critical places across four transport layers.</p>
+<p class="cite small"><b>Zhitao Li</b>, Jinjun Tang, Chuyun Zhao, Fan Gao. <em>Chaos, Solitons &amp; Fractals</em>, 167, 112998</p>
+</div>
+<a class="film" href="videos/2023-multiplex-centrality.mp4" aria-label="Watch film, 1 min 40 s: Improved centrality measure based on the adapted PageRank algorithm for urban transportation multiplex networks">
+<img src="images/films/2023-multiplex-centrality.webp" width="640" height="360" loading="lazy" alt="">
+<span>Watch film</span><time datetime="PT1M40S">1:40</time>
+</a>
+</li>
+<li data-topic="built">
+<span class="yr">2023</span>
+<div>
+<a class="title" href="https://doi.org/10.1016/j.tbs.2023.100630">The effects of the urban built environment on public transport ridership: similarities and differences</a>
+<p class="find">The built environment shapes bus, overall transit, taxi and shared bike ridership in more similar than different ways. Population density matters for all four.</p>
+<p class="cite small"><b>Zhitao Li</b>, Fan Gao, Chenxi Xiao, Jinjun Tang. <em>Travel Behaviour and Society</em>, 33, 100630</p>
+</div>
+<a class="film" href="videos/2023-ridership-built-environment.mp4" aria-label="Watch film, 1 min 44 s: The effects of the urban built environment on public transport ridership: similarities and differences">
+<img src="images/films/2023-ridership-built-environment.webp" width="640" height="360" loading="lazy" alt="">
+<span>Watch film</span><time datetime="PT1M44S">1:44</time>
+</a>
+</li>
+<li data-topic="network">
+<span class="yr">2023</span>
+<div>
+<a class="title" href="https://doi.org/10.1016/j.physa.2023.128977">Understanding the mobility of public transport systems based on weighted multiplex networks</a>
+<p class="find">In a joint metro, bus and shared bike network, 75% of the critical places are within 500 m of a metro station.</p>
+<p class="cite small"><b>Zhitao Li</b>, Chen Yuan, Jinjun Tang, Kexin Zhu, Xiaoyi Pan. <em>Physica A</em>, 624, 128977</p>
+</div>
+<a class="film" href="videos/2023-weighted-networks.mp4" aria-label="Watch film, 1 min 46 s: Understanding the mobility of public transport systems based on weighted multiplex networks">
+<img src="images/films/2023-weighted-networks.webp" width="640" height="360" loading="lazy" alt="">
+<span>Watch film</span><time datetime="PT1M46S">1:46</time>
+</a>
+</li>
+<li data-topic="network">
+<span class="yr">2021</span>
+<div>
+<a class="title" href="https://doi.org/10.1016/j.physa.2021.126018">Identifying critical metro stations in multiplex network based on D–S evidence theory</a>
+<p class="find">Removing the 20% of stations our metro–bus method ranks highest halves the network’s efficiency. The critical stations change from day to day.</p>
+<p class="cite small">Jinjun Tang, <b>Zhitao Li</b>, Fan Gao, Fang Zong. <em>Physica A</em>, 574, 126018</p>
+</div>
+</li>
+</ol>
+<button type="button" id="more" hidden>Show all</button>
+</section>
+
+<section class="wrap sec" id="background">
+<h2>Background</h2>
+<div class="cols">
+<div>
+<h3>Positions and education</h3>
+<ul>
+<li>Postdoctoral Fellow, Clemson University<span>July 2026 to present</span></li>
+<li>Research Assistant, Smart Transport Key Laboratory of Hunan Province, Central South University<span>July 2025 to June 2026</span></li>
+<li>Ph.D., Traffic and Transportation Engineering, Central South University<span>2020–2025<br>Dissertation: Spatiotemporal Analysis of Multi-Mode Public Transport Characteristics and Their Relationship with the Built Environment</span></li>
+<li>B.E., Traffic and Transportation, Central South University<span>2016–2020</span></li>
+</ul>
+</div>
+<div>
+<h3>Talks and reviewing</h3>
+<ul>
+<li>TRB Annual Meeting, Washington, DC<span>Poster, January 2027</span></li>
+<li>TRB Annual Meeting<span>Two posters, 2025</span></li>
+<li>International Symposium on Safe, Resilient, and Sustainable Transport, Changsha<span>Oral presentation, 2024</span></li>
+<li>12th Transport Research (Shanghai) Forum, Qingdao<span>Oral presentation, 2023</span></li>
+<li>Reviewer for 13 journals<span>Including Physica A, Transportation Research Parts A and D, Journal of Transport Geography, and Reliability Engineering &amp; System Safety. As of December 2026.</span></li>
+</ul>
+</div>
+<div>
+<h3>Awards</h3>
+<ul>
+<li>Outstanding Graduate, Central South University<span>2025</span></li>
+<li>President’s Scholarship Innovation Award, Central South University<span>2023/2024</span></li>
+<li>First Prize, Outstanding Paper, Annual Conference of the Hunan Society of Traffic Engineering<span>2023</span></li>
+<li>Second Prize, China Post-Graduate Mathematical Contest in Modeling<span>2022</span></li>
+<li>Mao Yisheng Railway Education Award<span>2021</span></li>
+</ul>
+</div>
+</div>
+</section>
+</main>
+
+<footer id="contact">
+<div class="wrap">
+<p class="say">I welcome collaboration on urban mobility, public transport and disaster evacuation.</p>
+<dl class="at">
+<div><dt>Email</dt><dd><a href="mailto:zhitaol@clemson.edu">zhitaol@clemson.edu</a></dd></div>
+<div><dt>Profiles</dt><dd><a href="https://scholar.google.com/citations?user=jm1bsEwAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-2979-5965">ORCID</a></dd></div>
+<div><dt>Location</dt><dd>Clemson, South Carolina, USA</dd></div>
+</dl>
+<p class="small">© 2027 Zhitao (Ian) Li</p>
+</div>
+</footer>
+<!-- 视频播放窗口，由 app.js 打开 -->
+<dialog id="player" aria-labelledby="player-title">
+<div class="bar">
+<h2 id="player-title"></h2>
+<button type="button" id="player-close">Close</button>
+</div>
+<video controls playsinline preload="none"></video>
+<p class="small"><span id="player-fail" role="alert"></span> <a id="player-paper" href="#publications">Read the paper</a></p>
+</dialog>
+</body>
+</html>
