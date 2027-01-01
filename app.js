@@ -178,7 +178,7 @@
     $('tell').replaceChildren(`${before} `, b, ` ${after}`);
     const { day } = shenzhen();
     const weekend = day === 'Saturday' || day === 'Sunday';
-    $('when').textContent = state === 'now' ? (weekend ? `${day} in Shenzhen. On a weekday at this hour:` : 'In Shenzhen now') : 'A weekday in Shenzhen';
+    $('when').textContent = state === 'now' ? (weekend ? `Local time in Shenzhen, ${day}. On a weekday:` : 'Local time in Shenzhen') : 'A weekday in Shenzhen';
     bars.forEach((g, i) => g.classList.toggle('on', i === h));
     shares.forEach((s, m) => { s.textContent = `${Math.round((row[m] / sum) * 100)}%`; });
     let near = maps.filter((m) => h >= m.from).length - 1;
