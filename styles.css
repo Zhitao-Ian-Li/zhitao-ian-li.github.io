@@ -46,6 +46,19 @@ figcaption,.small{font-size:var(--small);line-height:1.55;color:var(--ink3)}
 .top .name{font-family:var(--serif);font-size:var(--lead);color:var(--ink)}
 .top nav{display:flex;flex-wrap:wrap;gap:0 clamp(14px,2vw,28px);font-size:var(--small)}
 
+/* 喜欢：导航末尾的小心形，点过以后变实心，旁边是编号 */
+.top nav{margin-left:auto}
+.like{position:relative}
+.like button,.like button:hover{display:flex;align-items:center;justify-content:flex-end;gap:7px;min-width:56px;padding:0;background:none;color:var(--ink2);font-size:var(--small);font-variant-numeric:tabular-nums}
+.like svg{width:20px;height:20px;fill:none;stroke:var(--ink2);stroke-width:1.8;stroke-linejoin:round}
+.like button:hover svg{stroke:var(--link-hover)}
+.like.on button{cursor:default}
+.like.on svg,.like.on button:hover svg{fill:#FF7A7A;stroke:#FF7A7A}
+.like p{position:absolute;right:0;top:calc(100% - 4px);white-space:nowrap;font-size:var(--small);color:var(--ink2);opacity:0;transition:opacity .4s}
+.like.now p{opacity:1}
+@media (max-width:360px){.like p{font-size:14px}}
+@media (max-width:760px){.like{order:1;margin-left:auto}.like p{right:28px;top:50%;transform:translateY(-50%)}.like.now span{visibility:hidden}.top nav{order:2;flex-basis:100%;margin-left:0}}
+
 /* 首屏 */
 .hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(480px,100%),1fr));align-items:center;gap:24px 0}
 .intro{display:flex;flex-direction:column;gap:30px;padding:32px 32px 40px var(--side)}
@@ -254,7 +267,7 @@ footer .wrap>.small{grid-column:1/-1}
 
 @media print{
   :root{color-scheme:light;--bg:#fff;--band:#fff;--panel:#fff;--chip:#fff;--rule:#bbb;--ink:#000;--ink2:#222;--ink3:#444;--link:#000}
-  .top nav,.links,.news,.hero>figure,.topic figure,.film,.filmnote,.filters,#more,.skip{display:none!important}
+  .top nav,.like,.links,.news,.hero>figure,.topic figure,.film,.filmnote,.filters,#more,.skip{display:none!important}
   .pubs li[hidden]{display:flex!important}
   li{break-inside:avoid}
 }

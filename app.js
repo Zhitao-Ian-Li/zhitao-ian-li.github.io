@@ -269,3 +269,36 @@
     reply.hidden = false;
   }));
 })();
+
+// 喜欢：编号由记数服务给，同一个浏览器只记一次；服务连不上时心形照样变实心，只是没有编号
+(() => {
+  const LIKES = 'https://homepage-likes.zhitao-ian-li.workers.dev/';
+  const box = document.getElementById('like');
+  const button = box.querySelector('button');
+  let mine = null;
+  try { mine = localStorage.getItem('like'); } catch { /* 浏览器不许保存时，只在这一页有效 */ }
+
+  function liked(n) {
+    box.classList.add('on');
+    button.setAttribute('aria-label', 'You like this page');
+    button.title = 'You like this page';
+    button.querySelector('span').textContent = n ? n.toLocaleString('en-US') : '';
+  }
+  async function count() {
+    const r = await fetch(LIKES, { method: 'POST', signal: AbortSignal.timeout(4000) });
+    const { n } = await r.json();
+    return Number.isInteger(n) && n > 0 ? n : 0;
+  }
+  button.addEventListener('click', async () => {
+    if (box.classList.contains('on')) return;
+    liked(0);
+    const n = await count().catch(() => 0);
+    try { localStorage.setItem('like', n); } catch { /* 同上 */ }
+    liked(n);
+    box.querySelector('p').textContent = n ? `No. ${n.toLocaleString('en-US')} on board` : 'Welcome on board';
+    box.classList.add('now');
+    setTimeout(() => box.classList.remove('now'), 5000);
+  });
+  if (mine !== null) liked(Number(mine));
+  box.hidden = false;
+})();
